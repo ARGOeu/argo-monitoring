@@ -56,6 +56,12 @@ The results provide a quick overview of service operation and allow administrato
 
 Users can also filter the availability & reliability results by group, searching for specific groups in the **search group** area
 
-Users can export the results in the form of a CSV file by selecting **CSV** from  the **Export** drop-down list
+### Exporting Availability & Reliability Results
 
+The Availability & Reliability page provides an **Export** dropdown in the upper-right corner, allowing you to export the displayed results in one of two formats:
+
+* **CSV:** Export the availability and reliability results as a CSV file for further analysis or processing.
+* **PDF:** Export the results as a PDF document for reporting or sharing.
+
+The exported results correspond to the currently selected report and include the monthly Availability (Av) and Reliability (Re) values for each group.
 ![](/img/ui/image15.png)
