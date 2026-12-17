@@ -154,3 +154,6 @@ The goal is to ensure that downstream services do not appear fully provisioned w
 - **POEM Configuration:** The POEM integration is configured and prepared for use. This enables the management and retrieval of monitoring profiles required by the monitoring infrastructure. When this step is completed successfully, the final provisioning stage is automatically started. 
 - **Monitoring Box Setup:** The Monitoring Box service is initialized and connected to the tenant environment. This final step completes the monitoring infrastructure setup and enables monitoring operations. 
 - **Init Archiver Setup:** The archiver component is initialised for backup and redundancy purposes.
+
+![](/img/ui/automated_provisioning.png)
+
