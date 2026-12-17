@@ -42,23 +42,48 @@ Each status timeline can display the following status types:
 * **Critical** – The service or group is experiencing a critical issue.  
 * **Downtime** – The service or group is unavailable.  
 * **Unknown** – The status of the service or group cannot be determined.  
+* **Missing** – Status data are missing throughout the calculation process, so no results can be calculated.
 * **No data** – No status data is available for the selected period.
 
 **Status timeline**
 
-The Status page displays all available groups for the selected tenant as individual timelines.
+The Status page displays all available groups for the selected tenant as individual timelines. Each timeline provides an overview of the status changes recorded during the selected period.
 
 For each group, the following information is displayed:
 
-* **Name** of the group  
-* **Current status**, indicated by the colored status indicator next to the group name  
-* **Current time**, indicated by the NOW marker  
-* **Status timeline** showing how the group's status changed over the selected period  
-* **Status changes** represented by the corresponding status colors
+* **Name** of the group.
+* **Current status**, indicated by the colored status indicator next to the group name.
+* **Current time**, indicated by the NOW marker.
+* **Status timeline**, showing how the group's status changed over the selected period.
+* **Status changes**, status changes represented by the corresponding status colors
+* **Status events**, represented by markers and the corresponding status colors.
 
-The timeline allows users to see the status of a group throughout the selected period and identify when a status change occurred.
+The timeline allows users to identify when status changes occurred and investigate the events associated with them.
 
-Groups can be expanded using the arrow next to the group name to view additional information, where available.
+ **Explore the monitoring hierarchy**
+
+The Status page allows users to investigate the status of a group by expanding the different levels of the monitoring hierarchy.
+
+* Click the **arrow next to a group name** to expand it and display its underlying resources.
+* Expand the individual resources to navigate further down the hierarchy, from groups to services, endpoints, and individual monitoring metrics, where available.
+* Each level displays its own status indicator and timeline, allowing users to identify which underlying resource is contributing to a problematic status.
+
+This hierarchical view makes it possible to trace an issue from a group or service down to the specific endpoint or monitoring metric where the problem has been detected.
+
+By expanding the hierarchy, users can identify the affected resources and narrow down the source of a warning, critical condition, or downtime.
+
+**Inspect status events and error details**
+
+Users can inspect individual events directly from the timeline to understand what happened at a particular point in time.
+
+* **Hover over a status event or its timestamp** to inspect the available event information.
+* **Click on a status event** to open its detailed information.
+* The event details include the reported status, the corresponding date and time, and the message or output returned by the monitoring check. This information provides additional context about the detected condition and can help users understand the cause of the problem.
+
+The event details also provide options to **copy a link to the specific event** or **copy its details**, making it easier to share information when investigating or reporting an issue.
+
+This functionality allows users to move beyond the overall status indicator and examine the actual monitoring result responsible for a particular condition.
+
 
 **Date and time filters**
 
@@ -91,3 +116,7 @@ The timeline uses colors to make the status of each group easy to identify:
 | **Downtime** | The group is unavailable. |
 | **Unknown** | The group status cannot be determined. |
 | **No data** | No status information is available for the selected period. |
+
+
+![](/img/ui/status_timeline.png)
+

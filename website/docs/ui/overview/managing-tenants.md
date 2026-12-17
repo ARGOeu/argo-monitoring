@@ -92,6 +92,19 @@ On the right side of the page the tenant\_admin can view the communication lists
 
 - A toggle button exists to inform if the Public Downtimes feature is enabled or disabled for the tenant
 
+![](/img/ui/create_new_tenant.png)
+
+
+To create a new tenant, the Super Administrator must navigate to the Administration menu and select Tenants to access the tenant management page. From there, click the Create Tenant button to open the tenant creation form.
+
+The form allows the administrator to configure the new tenant by providing its basic information, primary contact details, infrastructure URLs, internal communication lists, and feature settings.
+
+After completing all mandatory fields and reviewing the provided information, click Create to submit the form. Once successfully created, the new tenant becomes available in the tenant list and can be selected to view its Overview page.
+
+Note: Only users with the super_admin role are authorized to create new tenants.
+
+![](/img/ui/create_tenant_button.png)
+
 ### **Update a tenant**
 
 | This action can be performed by both Super and Tenant Administrators.  |
@@ -110,7 +123,7 @@ To update a tenant:
    4. The changes do not conflict with existing tenant resources.  
 4. Click **Update** to apply all changes immediately. 
 
-![](/img/ui/image11.png)
+![](/img/ui/image28.png)
 
 ### **Delete a Tenant**
 
